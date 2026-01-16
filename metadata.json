@@ -1,0 +1,5 @@
+{
+  "name": "Pole-Zero Time Domain Explorer",
+  "description": "An interactive tool for visualizing complex poles on the s-plane and generating their corresponding time-domain equations and impulse responses.",
+  "requestFramePermissions": []
+}
